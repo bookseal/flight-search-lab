@@ -1,10 +1,10 @@
 # Flight Search Lab
 
-Public, versioned reports for comparing flight-search methods and date/route strategies. The home page is published with GitHub Pages.
+Public, versioned reports for comparing flight-search methods and date/route strategies. The GitHub Pages home page opens the latest report by default; its top-bar dropdown switches among preserved versions.
 
 ## Versioning
 
-Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not overwrite an earlier version. Add a new folder and update the root `index.html` when a new report is ready.
+Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not overwrite an earlier version. Add a new folder and update the root `index.html` dropdown when a new report is ready.
 
 ## Reports
 

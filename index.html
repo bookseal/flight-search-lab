@@ -1,1 +1,61 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flight Search Lab</title><style>body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:900px;margin:60px auto;padding:0 22px;color:#16243a;background:#f5f7fb}h1{font-size:42px;color:#12346b}.card{background:#fff;border:1px solid #dce4ef;border-radius:16px;padding:22px;margin:16px 0}a{color:#2455cc;text-decoration:none;font-weight:650}a:hover{text-decoration:underline}.tag{color:#5b6b83;font-size:14px}</style><h1>Flight Search Lab</h1><p>Versioned flight-search experiments. Each report is saved as a dated, timestamped topic so earlier results remain available.</p><div class="card"><h2>Report versions</h2><ul><li><a href="./versions/20261207_1231_fli-google-flex-multistop/">2026-12-07 12:31 · fli × Google Flights: flexible dates &amp; connections</a><br><span class="tag">v2 · low-token workflow, real connecting itinerary, Anywhere/Anytime limits</span></li><li><a href="./versions/20261206_1724_icn-han-flexible-fares/">2026-12-06 17:24 · ICN–HAN flexible fares</a><br><span class="tag">Historical v1 · preserved, with fli, Google Flights, and Skyscanner snapshot</span></li></ul></div><p class="tag">Version path format: <code>versions/YYYYMMDD_HHMM_topic/</code>. Reports are preserved, not overwritten.</p></html>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Search Lab</title>
+<style>
+:root{color-scheme:light;--ink:#14233b;--muted:#687993;--line:#dce5f0;--blue:#2455cc;--bg:#f4f7fb}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.topbar{height:68px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 clamp(16px,4vw,48px);background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #12294a0a;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,#1d3971,#3973dc);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:850}.brand-name{font-size:17px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}.brand-sub{font-size:12px;color:var(--muted);margin-top:1px}
+.version{display:flex;align-items:center;gap:10px}.version label{font-size:13px;color:var(--muted);font-weight:700}.version select{max-width:min(54vw,390px);height:40px;padding:0 36px 0 12px;border:1px solid #cbd6e5;border-radius:10px;background:#fff;color:var(--ink);font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}.version select:focus{outline:3px solid #2455cc2c;border-color:var(--blue)}
+main{width:100%;margin:0 auto}iframe{display:block;width:100%;height:calc(100vh - 68px);min-height:700px;border:0;background:var(--bg)}
+@media(max-width:620px){.topbar{height:auto;min-height:68px;align-items:flex-start;flex-direction:column;justify-content:center;padding:11px 16px;gap:8px}.version{width:100%}.version label{display:none}.version select{width:100%;max-width:none}.brand-sub{display:none}iframe{height:calc(100vh - 112px);min-height:700px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Flight Search Lab 홈" style="color:inherit;text-decoration:none">
+    <span class="mark" aria-hidden="true">✈</span>
+    <span><span class="brand-name">Flight Search Lab</span><br><span class="brand-sub">보고서 버전 아카이브</span></span>
+  </a>
+  <div class="version">
+    <label for="version-select">보고서 버전</label>
+    <select id="version-select" aria-label="보고서 버전 선택">
+      <option value="./versions/20261207_1231_fli-google-flex-multistop/" data-slug="20261207_1231_fli-google-flex-multistop">2026-12-07 · fli × Google Flights · v2</option>
+      <option value="./versions/20261206_1724_icn-han-flexible-fares/" data-slug="20261206_1724_icn-han-flexible-fares">2026-12-06 · ICN–HAN 유연 요금 · v1</option>
+    </select>
+  </div>
+</header>
+<main><iframe id="report-frame" title="최신 항공권 검색 보고서" src="./versions/20261207_1231_fli-google-flex-multistop/"></iframe></main>
+<script>
+(() => {
+  const select = document.getElementById('version-select');
+  const frame = document.getElementById('report-frame');
+  const options = Array.from(select.options);
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('version');
+  const initial = options.find(option => option.dataset.slug === requested) || options[0];
+  select.value = initial.value;
+  frame.src = initial.value;
+  function resizeFrame() {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc) return;
+      frame.style.height = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight) + 'px';
+    } catch (_) {}
+  }
+  frame.addEventListener('load', () => { resizeFrame(); requestAnimationFrame(resizeFrame); });
+  select.addEventListener('change', () => {
+    const option = select.options[select.selectedIndex];
+    frame.src = option.value;
+    frame.title = option.textContent.trim() + ' 보고서';
+    const url = new URL(location.href);
+    url.searchParams.set('version', option.dataset.slug);
+    history.replaceState(null, '', url);
+  });
+  window.addEventListener('resize', resizeFrame, {passive:true});
+})();
+</script>
+</body>
+</html>
