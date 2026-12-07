@@ -8,7 +8,7 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
-- `20261206_1724_icn-han-flexible-fares`: historical v1, comparing fli, Google Flights, and Skyscanner for ICN–HAN flexible one-month travel dates.
-- Future experiments focus on low-token workflows using fli and Google Flights.
+- `20261207_1231_fli-google-flex-multistop`: fli vs Google Flights for an actual ICN–HAN connecting itinerary, flexible dates, stop-count semantics, and Anywhere/Anytime limits. fli uses Google Flights data, so this is not an independent fare-source comparison.
+- `20261206_1724_icn-han-flexible-fares`: historical v1, comparing fli, Google Flights, and Skyscanner for ICN–HAN flexible one-month travel dates. Preserved unchanged.
 
 Prices are time-sensitive search snapshots, not booking guarantees. No purchase is made from this site.

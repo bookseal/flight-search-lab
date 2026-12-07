@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fli × Google Flights | 유연한 날짜와 경유 노선 실험 v2</title>
+<style>
+:root{--ink:#14233b;--muted:#62738c;--blue:#2455cc;--line:#dce5f0;--paper:#f4f7fb;--green:#167c5a;--amber:#9a6100}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{max-width:980px;margin:auto;padding:36px 22px 80px}a{color:var(--blue);font-weight:650;text-decoration:none}a:hover{text-decoration:underline}.eyebrow{font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.03em}h2{font-size:25px;margin:0 0 12px;letter-spacing:-.02em}h3{font-size:18px;margin:0 0 6px}.lead{font-size:19px;color:#344760;max-width:800px}.meta{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:24px 0}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:21px;box-shadow:0 8px 24px #1d35570a}.metric{font-size:27px;font-weight:800;letter-spacing:-.03em;margin:7px 0 1px}.sub{font-size:14px;color:var(--muted)}.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#e9f6f0;color:var(--green);font-size:13px;font-weight:750}.warn{background:#fff5df;color:var(--amber)}.section{margin-top:38px}.route{background:#102344;color:white;border-radius:18px;padding:22px;margin:18px 0}.route .leg{padding:13px 0;border-bottom:1px solid #ffffff2b}.route .leg:last-child{border-bottom:0}.route strong{color:#d7e8ff}.pill{display:inline-block;border:1px solid #d4dfef;border-radius:8px;padding:2px 8px;margin:3px;font-size:13px;color:#465873}.table{width:100%;border-collapse:collapse;background:white;border-radius:14px;overflow:hidden}.table th,.table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.table th{background:#eef3fa;color:#364962;font-size:14px}.table tr:last-child td{border-bottom:0}.note{border-left:4px solid #91a9d4;padding:12px 16px;background:#edf2fa;border-radius:0 10px 10px 0;color:#42536d}.caveat{border-left-color:#e2aa48;background:#fff7e8}.list{padding-left:22px}.list li{margin:9px 0}.sources li{margin:11px 0}.small{font-size:14px;color:var(--muted)}.footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow">Flight Search Lab · Version 2</div>
+<h1>fli × Google Flights<br>유연한 날짜와 경유 노선</h1>
+<p class="lead">Skyscanner 없이 fli로 실제 일정이 있는 왕복편을 가져오고, 같은 Google Flights 화면에서 노선과 가격을 대조했다. 결론부터 말하면 fli는 특정 항공편과 경유 구간을 찾을 수 있다. 다만 독립적인 가격 비교원은 아니다.</p>
+<p class="meta">검색 스냅샷: 2026-12-07 약 12:25–12:26 KST · ICN–HAN · 2027-02-08 출발 / 2027-03-10 귀국 · 성인 1명 · 일반석</p>
+<div class="grid">
+<section class="card"><span class="badge">실제 편명·구간 확인</span><div class="metric">15개</div><div class="sub">fli가 반환한 왕복 일정 수</div></section>
+<section class="card"><span class="badge">요금 일치</span><div class="metric">₩413,400</div><div class="sub">Air China 경유 왕복, fli와 Google Flights에서 확인</div></section>
+<section class="card"><span class="badge warn">토큰 절감량</span><div class="metric">미측정</div><div class="sub">토큰 사용량을 계측하지 않아 절감률은 주장하지 않음</div></section>
+</div>
+
+<section class="section">
+<h2>실험 1 · fli가 실제 경유편을 찾나?</h2>
+<p>가능하다. fli의 왕복 검색은 3초 안에 15개 조합을 반환했다. 조건은 ICN–HAN, 2027-02-08~03-10, 최대 2회 경유, 최저가 정렬, <code>top_n=3</code>이었다. fli JSON 결과의 최저가는 직항 조합 ₩356,085였다. 이 검색에서는 9개가 양방향 직항, 1개가 한쪽만 1회 경유, 5개가 각 방향 1회 경유였다. 한 방향에 2회 이상 경유하는 편은 이번 15개 안에서 발견되지 않았다.</p>
+<div class="route">
+<h3>확인된 경유 예시 · Air China 왕복 ₩413,400</h3>
+<div class="leg"><strong>출국 2027-02-08</strong><br>ICN 13:10 → PEK 14:15 · Air China CA124<br>베이징에서 <strong>9시간 55분</strong> 대기 · 야간 연결<br>PEK 00:10(+1) → HAN 03:15(+1) · Air China CA883</div>
+<div class="leg"><strong>귀국</strong><br>fli의 동가 왕복 조합은 귀국편 연결 공항이 여러 가지로 나뉘었다. 따라서 총액만 비교하지 말고 각 결과의 귀국 구간과 경유 대기시간까지 확인해야 한다.</div>
+</div>
+<p>Google Flights의 2027-02-08~03-10 검색에서도 Air China 왕복 ₩413,400이 표시됐고, 상세 패널에서 출국편 CA124의 ICN–PEK 구간, 9시간 55분 베이징 대기, CA883의 PEK–HAN 구간을 확인했다. 즉, 이 표본에서는 fli와 Google 화면의 가격 및 출국 연결편이 일치했다. 전체 귀국편 조합까지 Google에서 따로 선택해 검증한 것은 아니다.</p>
+<p><a href="https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20HAN%20on%202027-02-08%20through%202027-03-10&amp;curr=KRW&amp;hl=ko-KR&amp;gl=KR">같은 날짜의 Google Flights 검색 열기</a></p>
+</section>
+
+<section class="section">
+<h2>중요한 발견 · fli와 Google은 독립된 두 요금원이 아니다</h2>
+<div class="note caveat"><strong>가격 정확도 실험의 해석을 바꿔야 한다.</strong> fli의 공식 프로젝트 설명은 Google Flights 검색 페이지에서 데이터를 읽는 방식이라고 밝히고 있다. 결과 JSON의 <code>data_source</code>도 <code>google_flights</code>였다. 그러므로 “fli 대 Google”은 독립적인 두 공급자의 가격 대결이 아니다. fli의 구조화·자동화가 Google Flights 화면과 일치하는지 확인하는 실험이다. 실제 발권 가능 가격은 항공사/판매자 단계에서 다시 확인해야 한다.</div>
+<p>이 방식은 fli가 쓸모없다는 뜻이 아니다. 전체 브라우저 화면을 읽는 대신 날짜·가격·항공사·구간·경유 시간을 구조화된 JSON으로 받아 로컬에서 필터링할 수 있다. 다만 같은 Google 데이터에 기반하므로 가격 정확도의 독립 교차검증이라고 부르지는 않는다.</p>
+</section>
+
+<section class="section">
+<h2>“2회 이상 경유만”은 별도 후처리가 필요</h2>
+<table class="table"><thead><tr><th>도구 표현</th><th>이번 실험에서 확인한 의미</th></tr></thead><tbody>
+<tr><td>fli <code>--stops 2</code></td><td>최대 2회 경유 범주를 검색한다. 반환된 왕복편의 전체 stops 값이 2여도, 이는 출국 1회 + 귀국 1회일 수 있다.</td></tr>
+<tr><td>Google Flights “경유 2회 이하”</td><td>이 역시 상한 필터다. “구간당 2회 이상만”을 고르는 전용 선택지는 이 필터 메뉴에서 확인되지 않았다.</td></tr>
+<tr><td>구간당 2회 이상 탐색</td><td>fli 결과의 <code>outbound.stops</code>와 <code>return.stops</code>를 각각 검사해 원하는 구간만 남겨야 한다. 이번 ICN–HAN 15개 표본에는 그런 편이 없었다.</td></tr>
+</tbody></table>
+<p>따라서 검색 결과의 왕복 <code>stops=2</code>를 “편도 2회 경유”라고 읽으면 안 된다. 이 실험에서 ₩413,400 Air China 편은 출국 1회, 귀국 1회 경유였다.</p>
+</section>
+
+<section class="section">
+<h2>Anywhere / Anytime에 가까운 구성</h2>
+<table class="table"><thead><tr><th>목표</th><th>fli에서 가능한 방식</th><th>한계</th></tr></thead><tbody>
+<tr><td><strong>Anywhere</strong><br>목적지 미정</td><td>MCP의 <code>search_explore</code>가 <code>ANYWHERE</code>와 지역 옵션으로 여러 목적지를 한 번에 제안한다.</td><td>특정 출발일이 필요하다. 왕복 체류는 1–23박의 고정 길이여야 한다.</td></tr>
+<tr><td><strong>Anytime</strong><br>출발일 미정</td><td><code>search_dates</code>로 고정 목적지와 체류 길이에 대해 출발일 범위를 훑는다.</td><td>최대 93일 범위이며 날짜별 검색을 수행한다. 출발일과 목적지를 모두 자유롭게 하려면 날짜와 후보 목적지를 조합해야 한다.</td></tr>
+<tr><td><strong>30박 이상</strong></td><td>후보 목적지별 <code>search_dates</code>에 30박 체류 길이와 날짜 범위를 넣고, 결과를 로컬에서 합쳐 정렬한다.</td><td><code>search_explore</code>의 23박 제한을 직접 넘길 수 없다.</td></tr>
+</tbody></table>
+<p class="note">구현 제안: 짧은 체류의 목적지 발굴은 Explore 한 번으로 시작하고, 30박 이상은 목적지를 몇 개로 줄인 뒤 날짜 범위 검색을 한다. 그 다음 상위 후보만 실제 편명 검색과 Google 화면에서 재검증한다. “Anywhere × Anytime × 30박 이상”을 한 번의 Explore 호출로 해결하는 기능은 문서상 제공되지 않는다.</p>
+</section>
+
+<section class="section">
+<h2>토큰과 시간 · 이번에 측정된 것</h2>
+<ul class="list">
+<li>fli CLI 왕복 검색: 약 3초, 결과 15개. <code>top_n=3</code>일 때 공식 문서상 검색 페이지 fetch는 <code>1 + top_n = 4</code>회다.</li>
+<li>fli의 전체 JSON 원본은 50,882바이트였다. 이를 대화에 통째로 넘기지 않고 로컬에서 가격·경유 수·구간별 편명만 추출했다.</li>
+<li>Google Flights 페이지의 체감 시간을 같은 방식으로 재지 않았고, 토큰 수 계측도 없었다. 따라서 “토큰을 몇 % 절약했다”는 숫자는 아직 없다.</li>
+<li>다음 비교에서는 원본 JSON을 모델에 넣지 않는 방식을 유지하고, 도구 호출 수·응답 바이트·실제 모델 토큰을 따로 기록해야 한다. 검색 범위를 빨리 줄이려다 <code>top_n</code>을 너무 낮추면 다른 항공사 조합을 놓칠 수 있으므로, 후보가 한 항공사로 쏠릴 때만 상향한다.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>결론</h2>
+<ul class="list">
+<li><strong>fli로 실제 경유편 조회 가능:</strong> Air China와 HK Express 예시에서 편명, 환승 공항, 대기시간이 구체적으로 나왔다.</li>
+<li><strong>정확도:</strong> 현재 표본에서 fli와 Google Flights 화면이 ₩413,400 및 출국 구간에서 일치했다. 다만 같은 Google Flights 출처라 독립 검증은 아니다.</li>
+<li><strong>더 많은 경유:</strong> 구간별 경유 수를 필터링할 수 있지만, 이번 표본에서는 편도 2회 이상 경유는 나오지 않았다. 다음 실험은 날짜나 목적지를 바꿔 해당 결과가 실제로 얼마나 나오는지 확인해야 한다.</li>
+<li><strong>추천 흐름:</strong> 목적지/날짜 후보를 fli로 좁히고 → JSON을 로컬에서 후처리하고 → 상위 실제 편만 Google Flights에서 확인한다. 예약은 하지 않았다.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>교차 확인 링크</h2>
+<ul class="sources">
+<li><a href="https://github.com/punitarani/fli">fli 공식 GitHub 저장소</a> — Google Flights 기반 구현, 검색 결과와 제한 사항.</li>
+<li><a href="https://punitarani.github.io/fli/guides/mcp">fli MCP 문서</a> — <code>search_flights</code>, <code>search_dates</code>, <code>search_explore</code> 파라미터와 페이지 fetch 비용.</li>
+<li><a href="https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20HAN%20on%202027-02-08%20through%202027-03-10&amp;curr=KRW&amp;hl=ko-KR&amp;gl=KR">Google Flights ICN–HAN 검색</a> — 날짜가 지정된 같은 검색으로 연결된다. 가격은 바뀔 수 있다.</li>
+</ul>
+</section>
+<p class="footer">가격은 2026-12-07 약 12:25–12:26 KST의 검색 스냅샷이다. Google Flights 화면의 최저 직항가는 검색 중 ₩355,713에서 ₩356,085로 갱신됐다. 가격·운항편·판매처는 바뀔 수 있으며, 본 페이지는 예약을 진행하지 않는다. 이전 버전은 보존되어 있다: <a href="../20261206_1724_icn-han-flexible-fares/">v1 · 2026-12-06</a>.</p>
+</main></body></html>
