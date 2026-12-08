@@ -8,6 +8,7 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261208_1542_icn-han-stopover-price-comparison`: live Google Flights recheck comparing the lowest direct ICN–HAN fare with Hong Kong 7-night and Shenzhen 7-night stopovers; preserves Google Flights summary screenshots and booking links.
 - `20261207_1231_fli-google-flex-multistop`: fli vs Google Flights for an actual ICN–HAN connecting itinerary, flexible dates, stop-count semantics, and Anywhere/Anytime limits. fli uses Google Flights data, so this is not an independent fare-source comparison.
 - `20261206_1724_icn-han-flexible-fares`: historical v1, comparing fli, Google Flights, and Skyscanner for ICN–HAN flexible one-month travel dates. Preserved unchanged.
 
