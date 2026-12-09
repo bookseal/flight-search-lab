@@ -8,6 +8,8 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261209_1905_icn-han-hk-db-sweep`: 46 Google Flights one-way route/date searches and 190 derived Hong Kong–Hanoi itinerary combinations. The report distinguishes observed leg quotes, calculated sums, and the separately confirmed multi-city summary.
+
 - `20261208_1729_icn-han-hongkong-flexible`: Flexible 2027 ICN–HAN trip with Hong Kong on the outbound or return; records the explored combinations and explicitly marks the search as incomplete.
 
 - `20261208_1640_icn-han-japan-seasia-stopovers`: Japan and Southeast Asia 7-night stopover comparison; separates search-card fares from confirmed booking-summary totals.
