@@ -8,6 +8,7 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261213_1731_icn-szx-han-db-history`: Adds a column-based database view of the full Fli search logs, historical fare reconciliation, and a cautious assessment of a separate Hanoi–Shenzhen round trip; preserves the single-column high-contrast v10 layout.
 - `20261213_1709_icn-szx-han-readable`: Readability update to v9 with explicit high-contrast colors, larger type, and a single-column layout across summary, itinerary cards, and logs. Preserves the full Fli-only report and minimum 3-night Shenzhen filter.
 - `20261213_1626_icn-szx-han-3night-min`: Fli-only ICN–SZX–HAN–ICN search with a minimum 3-night Shenzhen stop and 30 Hanoi nights. Includes the three tied lowest derived itineraries and the full search logs in collapsible sections; summed one-way fares are not a confirmed through-ticket price.
 - `20261209_1905_icn-han-hk-db-sweep`: 46 Google Flights one-way route/date searches and 190 derived Hong Kong–Hanoi itinerary combinations. The report distinguishes observed leg quotes, calculated sums, and the separately confirmed multi-city summary.
