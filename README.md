@@ -8,7 +8,8 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
-- `20261213_2007_four-routes-verified-v14`: Single-column comparison of four routes with seller/airline booking-screen totals and embedded screenshots. Shenzhen and Hong Kong direct trips are both 7 nights; Hanoi–Shenzhen uses three separately booked tickets with per-leg seller prices.
+- `20261213_2105_four-routes-jan-official-v15`: Dark-mode, responsive ticket-row comparison for four January 2027 routes, with airline logos, prominent dates/weekdays, carrier-direct booking links, and official-screen evidence. Shenzhen 7-night option returns nonstop from Shenzhen to Incheon; Hanoi–Shenzhen is three separately booked tickets with an overnight wait in Hanoi. No Agoda/OTA fare is used in the totals. Passenger details and payment were not entered.
+- `20261213_2007_four-routes-verified-v14`: Preserved version before the January-only, carrier-direct revision. Single-column comparison of four routes with seller/airline booking-screen totals and embedded screenshots. Shenzhen and Hong Kong direct trips are both 7 nights; Hanoi–Shenzhen uses three separately booked tickets with per-leg seller prices.
 - `20261213_1928_four-routes-ticket-view`: Preserved v13 ticket-style comparison; its Shenzhen/Hong Kong trips were 3 nights and its prices were search quotes, not seller checkout totals.
 - `20261213_1900_icn-han-szx-three-options`: Compares Hanoi nonstop round-trip, current v3 Shenzhen return stop, and a separate nonstop ICN–SZX round trip. Fli results shortlist candidates; Google Flights verifies current seller totals. Expandable Fli JSON logs are included.
 - `20261213_1731_icn-szx-han-db-history`: Adds a column-based database view of the full Fli search logs, historical fare reconciliation, and a cautious assessment of a separate Hanoi–Shenzhen round trip; preserves the single-column high-contrast v10 layout.
