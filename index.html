@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flight Search Lab</title>
 <style>
-:root{color-scheme:light;--ink:#14233b;--muted:#687993;--line:#dce5f0;--blue:#2455cc;--bg:#f4f7fb}
+:root{color-scheme:dark;--ink:#eef5ff;--muted:#b0bfd1;--line:#293e54;--blue:#7be6cf;--bg:#080e17}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.topbar{height:68px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 clamp(16px,4vw,48px);background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #12294a0a;backdrop-filter:blur(12px)}
+.topbar{height:68px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 clamp(16px,4vw,48px);background:rgba(11,20,32,.96);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #0005;backdrop-filter:blur(12px)}
 .brand{display:flex;align-items:center;gap:11px;min-width:0}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,#1d3971,#3973dc);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:850}.brand-name{font-size:17px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}.brand-sub{font-size:12px;color:var(--muted);margin-top:1px}
-.version{display:flex;align-items:center;gap:10px}.version label{font-size:13px;color:var(--muted);font-weight:700}.version select{max-width:min(54vw,390px);height:40px;padding:0 36px 0 12px;border:1px solid #cbd6e5;border-radius:10px;background:#fff;color:var(--ink);font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}.version select:focus{outline:3px solid #2455cc2c;border-color:var(--blue)}
+.version{display:flex;align-items:center;gap:10px}.version label{font-size:13px;color:var(--muted);font-weight:700}.version select{max-width:min(54vw,390px);height:40px;padding:0 36px 0 12px;border:1px solid #38516a;border-radius:10px;background:#132235;color:var(--ink);font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}.version select:focus{outline:3px solid #7be6cf40;border-color:var(--blue)}
 main{width:100%;margin:0 auto}iframe{display:block;width:100%;height:calc(100vh - 68px);min-height:700px;border:0;background:var(--bg)}
 @media(max-width:620px){.topbar{height:auto;min-height:68px;align-items:flex-start;flex-direction:column;justify-content:center;padding:11px 16px;gap:8px}.version{width:100%}.version label{display:none}.version select{width:100%;max-width:none}.brand-sub{display:none}iframe{height:calc(100vh - 112px);min-height:700px}}
 </style>
@@ -22,6 +22,7 @@ main{width:100%;margin:0 auto}iframe{display:block;width:100%;height:calc(100vh 
   <div class="version">
     <label for="version-select">보고서 버전</label>
     <select id="version-select" aria-label="보고서 버전 선택">
+      <option value="./versions/20261213_2143_four-routes-cabin-only-v16/" data-slug="20261213_2143_four-routes-cabin-only-v16">2026-12-13 21:43 · 1월 항공권 · 기내 짐 기준 · v16</option>
       <option value="./versions/20261213_2105_four-routes-jan-official-v15/" data-slug="20261213_2105_four-routes-jan-official-v15">2026-12-13 21:05 · 1월 항공사 공식 예약가 · v15</option>
       <option value="./versions/20261213_2007_four-routes-verified-v14/" data-slug="20261213_2007_four-routes-verified-v14">2026-12-13 20:07 · 4개 노선 실제 예약가 확인 · v14</option>
       <option value="./versions/20261213_1928_four-routes-ticket-view/" data-slug="20261213_1928_four-routes-ticket-view">2026-12-13 19:28 · 4개 항공노선 티켓형 비교 · v13</option>
@@ -40,7 +41,7 @@ main{width:100%;margin:0 auto}iframe{display:block;width:100%;height:calc(100vh 
     </select>
   </div>
 </header>
-<main><iframe id="report-frame" title="최신 항공권 검색 보고서" src="./versions/20261213_2105_four-routes-jan-official-v15/"></iframe></main>
+<main><iframe id="report-frame" title="최신 항공권 검색 보고서" src="./versions/20261213_2143_four-routes-cabin-only-v16/"></iframe></main>
 <script>
 (() => {
   const select = document.getElementById('version-select');
@@ -58,7 +59,16 @@ main{width:100%;margin:0 auto}iframe{display:block;width:100%;height:calc(100vh 
       frame.style.height = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight) + 'px';
     } catch (_) {}
   }
-  frame.addEventListener('load', () => { resizeFrame(); requestAnimationFrame(resizeFrame); });
+  let sizeObserver;
+  frame.addEventListener('load', () => {
+    sizeObserver?.disconnect();
+    resizeFrame();
+    requestAnimationFrame(resizeFrame);
+    try {
+      sizeObserver = new ResizeObserver(resizeFrame);
+      sizeObserver.observe(frame.contentDocument.body);
+    } catch (_) {}
+  });
   select.addEventListener('change', () => {
     const option = select.options[select.selectedIndex];
     frame.src = option.value;
