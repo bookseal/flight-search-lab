@@ -33,3 +33,5 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 - `20261206_1724_icn-han-flexible-fares`: historical v1, comparing fli, Google Flights, and Skyscanner for ICN–HAN flexible one-month travel dates. Preserved unchanged.
 
 Prices are time-sensitive search snapshots, not booking guarantees. No purchase is made from this site.
+
+- `20261215_1715_hkexpress-booking-layout-v27`: Recasts the two route options as dark HK Express-style flight-selection rows; each ticket shows one adult's one-way fare, while the itinerary summary keeps the 2-adult total.
