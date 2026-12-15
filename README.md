@@ -35,3 +35,5 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 Prices are time-sensitive search snapshots, not booking guarantees. No purchase is made from this site.
 
 - `20261215_1715_hkexpress-booking-layout-v27`: Recasts the two route options as dark HK Express-style flight-selection rows; each ticket shows one adult's one-way fare, while the itinerary summary keeps the 2-adult total.
+
+- `20261215_1729_hkexpress-official-flight-picker-v28`: Rebuilds the two route options around the live HK Express booking pattern: booking-summary band, progress-like comparison stage, per-leg date/fare carousel, and horizontal flight results with minimum one-adult fare. Keeps dark mode and the 2-adult trip total separately.
