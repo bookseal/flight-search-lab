@@ -1,0 +1,424 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "ICN",
+    "destination": "HAN",
+    "departure_date": "2027-01-20",
+    "return_date": null,
+    "departure_window": null,
+    "airlines": null,
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "DEPARTURE_TIME",
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null
+  },
+  "count": 10,
+  "flights": [
+    {
+      "duration": 320,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T06:20:00",
+          "arrival_time": "2027-01-20T09:40:00",
+          "duration": 320,
+          "airline": {
+            "code": "9G",
+            "name": "9G Rail"
+          },
+          "flight_number": "411",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": false,
+            "legroom_rating": 2,
+            "power_type": "usb",
+            "video_type": "stream_to_device",
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgI5RzIDNDExagcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 305,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T06:25:00",
+          "arrival_time": "2027-01-20T09:30:00",
+          "duration": 305,
+          "airline": {
+            "code": "VJ",
+            "name": "VietJet Air"
+          },
+          "flight_number": "963",
+          "aircraft": "Airbus A321",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJWSjIDOTYzagcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 310,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T08:00:00",
+          "arrival_time": "2027-01-20T11:10:00",
+          "duration": 310,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "441",
+          "aircraft": "Airbus A330",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 1080400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJLRTIDNDQxagcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 300,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T09:10:00",
+          "arrival_time": "2027-01-20T12:10:00",
+          "duration": 300,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "445",
+          "aircraft": "Airbus A330",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 1080400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJLRTIDNDQ1agcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 290,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T10:35:00",
+          "arrival_time": "2027-01-20T13:25:00",
+          "duration": 290,
+          "airline": {
+            "code": "VN",
+            "name": "Vietnam Airlines"
+          },
+          "flight_number": "417",
+          "aircraft": "Boeing 787",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 1241800.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJWTjIDNDE3agcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 305,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T11:05:00",
+          "arrival_time": "2027-01-20T14:10:00",
+          "duration": 305,
+          "airline": {
+            "code": "VJ",
+            "name": "VietJet Air"
+          },
+          "flight_number": "961",
+          "aircraft": "Airbus A321",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJWSjIDOTYxagcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 290,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T18:05:00",
+          "arrival_time": "2027-01-20T20:55:00",
+          "duration": 290,
+          "airline": {
+            "code": "VN",
+            "name": "Vietnam Airlines"
+          },
+          "flight_number": "415",
+          "aircraft": "Airbus A350",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 1137800.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJWTjIDNDE1agcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 300,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T18:45:00",
+          "arrival_time": "2027-01-20T21:45:00",
+          "duration": 300,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "447",
+          "aircraft": "Boeing 777",
+          "legroom": "33 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 33
+          }
+        }
+      ],
+      "price": 1652400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJLRTIDNDQ3agcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 295,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T19:30:00",
+          "arrival_time": "2027-01-20T22:25:00",
+          "duration": 295,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "449",
+          "aircraft": "Airbus A330",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 1236400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTIwIh8KA0lDThIKMjAyNy0wMS0yMBoDSEFOKgJLRTIDNDQ5agcIARIDSUNOcgcIARIDSEFOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 320,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-01-20T21:20:00",
+          "arrival_time": "2027-01-21T00:40:00",
+          "duration": 320,
+          "airline": {
+            "code": "7C",
+            "name": "Jeju Air"
+          },
+          "flight_number": "2201",
+          "aircraft": "Boeing 737MAX 8 Passenger",
+          "legroom": "29 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "legroom_rating": 2,
+            "power_type": "usb",
+            "seat_quality": "below_average",
+            "legroom_inches": 29
+          }
+        }
+      ],
+      "price": 632400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTIwIiAKA0lDThIKMjAyNy0wMS0yMBoDSEFOKgI3QzIEMjIwMWoHCAESA0lDTnIHCAESA0hBTkABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20HAN%20on%202027-01-20&curr=KRW&hl=en-US&gl=KR"
+}

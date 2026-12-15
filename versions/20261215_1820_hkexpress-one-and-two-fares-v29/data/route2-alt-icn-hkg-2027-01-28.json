@@ -1,0 +1,843 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "ICN",
+    "destination": "HKG",
+    "departure_date": "2027-01-28",
+    "return_date": null,
+    "departure_window": null,
+    "airlines": null,
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "DEPARTURE_TIME",
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null
+  },
+  "count": 21,
+  "flights": [
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T01:55:00",
+          "arrival_time": "2027-01-28T05:00:00",
+          "duration": 245,
+          "airline": {
+            "code": "CX",
+            "name": "Cathay Pacific"
+          },
+          "flight_number": "427",
+          "aircraft": "Airbus A321neo",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 871400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJDWDIDNDI3agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T02:25:00",
+          "arrival_time": "2027-01-28T05:30:00",
+          "duration": 245,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "615",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": 324600.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJVTzIDNjE1agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T02:35:00",
+          "arrival_time": "2027-01-28T05:45:00",
+          "duration": 250,
+          "airline": {
+            "code": "HX",
+            "name": "Hong Kong Airlines"
+          },
+          "flight_number": "625",
+          "aircraft": "Airbus A321",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJIWDIDNjI1agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T06:45:00",
+          "arrival_time": "2027-01-28T09:50:00",
+          "duration": 245,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "617",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": 324600.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJVTzIDNjE3agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T08:10:00",
+          "arrival_time": "2027-01-28T11:20:00",
+          "duration": 250,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "2001",
+          "aircraft": "Airbus A330",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 855000.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJLRTIEMjAwMWoHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T08:55:00",
+          "arrival_time": "2027-01-28T12:05:00",
+          "duration": 250,
+          "airline": {
+            "code": "TW",
+            "name": "T'way Air"
+          },
+          "flight_number": "637",
+          "aircraft": "Boeing 737MAX 8 Passenger",
+          "legroom": "29 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "legroom_rating": 2,
+            "power_type": "usb",
+            "seat_quality": "below_average",
+            "legroom_inches": 29
+          }
+        }
+      ],
+      "price": 489800.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJUVzIDNjM3agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 240,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T09:00:00",
+          "arrival_time": "2027-01-28T12:00:00",
+          "duration": 240,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "2003",
+          "aircraft": "Airbus A321neo",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": false,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "stream_to_device",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 855000.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJLRTIEMjAwM2oHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 255,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T10:00:00",
+          "arrival_time": "2027-01-28T13:15:00",
+          "duration": 255,
+          "airline": {
+            "code": "CX",
+            "name": "Cathay Pacific"
+          },
+          "flight_number": "417",
+          "aircraft": "Airbus A330",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 871400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJDWDIDNDE3agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T12:25:00",
+          "arrival_time": "2027-01-28T15:30:00",
+          "duration": 245,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "619",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": 324600.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJVTzIDNjE5agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 255,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T13:35:00",
+          "arrival_time": "2027-01-28T16:50:00",
+          "duration": 255,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "2005",
+          "aircraft": "Airbus A321neo",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 855000.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJLRTIEMjAwNWoHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T13:50:00",
+          "arrival_time": "2027-01-28T17:00:00",
+          "duration": 250,
+          "airline": {
+            "code": "CX",
+            "name": "Cathay Pacific"
+          },
+          "flight_number": "453",
+          "aircraft": "Airbus A321neo",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 871400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJDWDIDNDUzagcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 255,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T14:30:00",
+          "arrival_time": "2027-01-28T17:45:00",
+          "duration": 255,
+          "airline": {
+            "code": "HX",
+            "name": "Hong Kong Airlines"
+          },
+          "flight_number": "629",
+          "aircraft": "Airbus A320",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "in_seat_video": false,
+            "legroom_rating": 2,
+            "video_type": "stream_to_device",
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJIWDIDNjI5agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T15:00:00",
+          "arrival_time": "2027-01-28T18:10:00",
+          "duration": 250,
+          "airline": {
+            "code": "CX",
+            "name": "Cathay Pacific"
+          },
+          "flight_number": "411",
+          "aircraft": "Boeing 777",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 1075400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJDWDIDNDExagcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T15:45:00",
+          "arrival_time": "2027-01-28T18:50:00",
+          "duration": 245,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "631",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": 284600.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJVTzIDNjMxagcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 260,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T19:15:00",
+          "arrival_time": "2027-01-28T22:35:00",
+          "duration": 260,
+          "airline": {
+            "code": "ZE",
+            "name": "Eastar Jet"
+          },
+          "flight_number": "861",
+          "aircraft": "Boeing 737",
+          "legroom": "29 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 29
+          }
+        }
+      ],
+      "price": null,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJaRTIDODYxagcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 255,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T19:25:00",
+          "arrival_time": "2027-01-28T22:40:00",
+          "duration": 255,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "2007",
+          "aircraft": "Airbus A321neo",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "wifi": true,
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": false,
+            "legroom_rating": 1,
+            "wifi_tier": "paid",
+            "power_type": "plug_and_usb",
+            "video_type": "stream_to_device",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 855000.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJLRTIEMjAwN2oHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T19:35:00",
+          "arrival_time": "2027-01-28T22:40:00",
+          "duration": 245,
+          "airline": {
+            "code": "CX",
+            "name": "Cathay Pacific"
+          },
+          "flight_number": "419",
+          "aircraft": "Airbus A330",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 1,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 1075400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJDWDIDNDE5agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T20:00:00",
+          "arrival_time": "2027-01-28T23:10:00",
+          "duration": 250,
+          "airline": {
+            "code": "KE",
+            "name": "Korean Air"
+          },
+          "flight_number": "2011",
+          "aircraft": "Airbus A350",
+          "legroom": "32 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "in_seat_video": true,
+            "on_demand_video": true,
+            "legroom_rating": 3,
+            "power_type": "plug_and_usb",
+            "video_type": "on_demand",
+            "seat_quality": "above_average",
+            "legroom_inches": 32
+          }
+        }
+      ],
+      "price": 855000.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJLRTIEMjAxMWoHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 250,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T20:25:00",
+          "arrival_time": "2027-01-28T23:35:00",
+          "duration": 250,
+          "airline": {
+            "code": "7C",
+            "name": "Jeju Air"
+          },
+          "flight_number": "6013",
+          "aircraft": "Boeing 737MAX 8 Passenger",
+          "legroom": "29 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "power": true,
+            "usb_power": true,
+            "legroom_rating": 2,
+            "power_type": "usb",
+            "seat_quality": "below_average",
+            "legroom_inches": 29
+          }
+        }
+      ],
+      "price": 270400.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgI3QzIENjAxM2oHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 215,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T21:05:00",
+          "arrival_time": "2027-01-28T23:40:00",
+          "duration": 215,
+          "airline": {
+            "code": "BX",
+            "name": "Air Busan"
+          },
+          "flight_number": "9835",
+          "aircraft": "Airbus A321",
+          "legroom": "31 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 1,
+            "seat_quality": "average",
+            "legroom_inches": 31
+          }
+        }
+      ],
+      "price": 339800.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTI4IiAKA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJCWDIEOTgzNWoHCAESA0lDTnIHCAESA0hLR0ABQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=en-US&gl=KR"
+    },
+    {
+      "duration": 245,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-01-28T21:50:00",
+          "arrival_time": "2027-01-29T00:55:00",
+          "duration": 245,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "627",
+          "aircraft": "Airbus A321neo",
+          "legroom": "28 inches",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average",
+            "legroom_inches": 28
+          }
+        }
+      ],
+      "price": 284600.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTI4Ih8KA0lDThIKMjAyNy0wMS0yOBoDSEtHKgJVTzIDNjI3agcIARIDSUNOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=en-US&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20HKG%20on%202027-01-28&curr=KRW&hl=en-US&gl=KR"
+}

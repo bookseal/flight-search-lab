@@ -1,0 +1,98 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "HKG",
+    "destination": "HAN",
+    "departure_date": "2027-02-06",
+    "return_date": null,
+    "departure_window": null,
+    "airlines": [
+      "UO"
+    ],
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "CHEAPEST",
+    "passengers": 1,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null
+  },
+  "count": 2,
+  "flights": [
+    {
+      "duration": 130,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-02-06T19:55:00",
+          "arrival_time": "2027-02-06T21:05:00",
+          "duration": 130,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "542",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 146156.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTA2Ih8KA0hLRxIKMjAyNy0wMi0wNhoDSEFOKgJVTzIDNTQyagcIARIDSEtHcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "duration": 135,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "departure_time": "2027-02-06T07:35:00",
+          "arrival_time": "2027-02-06T08:50:00",
+          "duration": 135,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "540",
+          "aircraft": "Airbus A320",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 257398.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTA2Ih8KA0hLRxIKMjAyNy0wMi0wNhoDSEFOKgJVTzIDNTQwagcIARIDSEtHcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&curr=KRW&hl=ko&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20HAN%20on%202027-02-06&curr=KRW&hl=ko&gl=KR"
+}

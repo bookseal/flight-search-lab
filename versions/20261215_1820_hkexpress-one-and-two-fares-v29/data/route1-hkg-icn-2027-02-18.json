@@ -1,0 +1,200 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "HKG",
+    "destination": "ICN",
+    "departure_date": "2027-02-18",
+    "return_date": null,
+    "departure_window": null,
+    "airlines": [
+      "UO"
+    ],
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "CHEAPEST",
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null
+  },
+  "count": 5,
+  "flights": [
+    {
+      "duration": 205,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "departure_time": "2027-02-18T07:15:00",
+          "arrival_time": "2027-02-18T11:40:00",
+          "duration": 205,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "618",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 302237.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA0hLRxIKMjAyNy0wMi0xOBoDSUNOKgJVTzIDNjE4agcIARIDSEtHcgcIARIDSUNOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "duration": 205,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "departure_time": "2027-02-18T16:40:00",
+          "arrival_time": "2027-02-18T21:05:00",
+          "duration": 205,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "626",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 302237.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA0hLRxIKMjAyNy0wMi0xOBoDSUNOKgJVTzIDNjI2agcIARIDSEtHcgcIARIDSUNOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "duration": 205,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "departure_time": "2027-02-18T21:05:00",
+          "arrival_time": "2027-02-19T01:30:00",
+          "duration": 205,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "614",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 302237.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA0hLRxIKMjAyNy0wMi0xOBoDSUNOKgJVTzIDNjE0agcIARIDSEtHcgcIARIDSUNOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "duration": 205,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "departure_time": "2027-02-18T01:20:00",
+          "arrival_time": "2027-02-18T05:45:00",
+          "duration": 205,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "616",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 333043.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA0hLRxIKMjAyNy0wMi0xOBoDSUNOKgJVTzIDNjE2agcIARIDSEtHcgcIARIDSUNOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "duration": 205,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "arrival_airport": {
+            "code": "ICN",
+            "name": "Incheon International Airport"
+          },
+          "departure_time": "2027-02-18T10:30:00",
+          "arrival_time": "2027-02-18T14:55:00",
+          "duration": 205,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "630",
+          "aircraft": "Airbus A321neo",
+          "legroom": "71\uc13c\ud2f0\ubbf8\ud130",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 333043.0,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA0hLRxIKMjAyNy0wMi0xOBoDSUNOKgJVTzIDNjMwagcIARIDSEtHcgcIARIDSUNOQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-18&curr=KRW&hl=ko&gl=KR"
+}
