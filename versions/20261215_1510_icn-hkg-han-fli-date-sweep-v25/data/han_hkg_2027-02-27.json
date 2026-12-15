@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "HAN",
+    "destination": "HKG",
+    "departure_date": "2027-02-27",
+    "return_date": null,
+    "departure_window": null,
+    "airlines": [
+      "UO"
+    ],
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "CHEAPEST",
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null
+  },
+  "count": 1,
+  "flights": [
+    {
+      "duration": 120,
+      "stops": 0,
+      "legs": [
+        {
+          "departure_airport": {
+            "code": "HAN",
+            "name": "Noi Bai International Airport"
+          },
+          "arrival_airport": {
+            "code": "HKG",
+            "name": "Chek Lap Kok International Airport"
+          },
+          "departure_time": "2027-02-27T09:35:00",
+          "arrival_time": "2027-02-27T12:35:00",
+          "duration": 120,
+          "airline": {
+            "code": "UO",
+            "name": "Hong Kong Express Airways"
+          },
+          "flight_number": "541",
+          "aircraft": "Airbus A320",
+          "legroom": "71센티미터",
+          "cabin": "ECONOMY",
+          "amenities": {
+            "legroom_rating": 2,
+            "seat_quality": "below_average"
+          }
+        }
+      ],
+      "price": 221985,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAyLTI3Ih8KA0hBThIKMjAyNy0wMi0yNxoDSEtHKgJVTzIDNTQxagcIARIDSEFOcgcIARIDSEtHQAFAAUgBcAGCAQsI____________AZgBAg&curr=KRW&hl=ko&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HAN%20to%20HKG%20on%202027-02-27&curr=KRW&hl=ko&gl=KR"
+}

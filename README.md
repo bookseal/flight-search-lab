@@ -8,6 +8,7 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261215_1510_icn-hkg-han-fli-date-sweep-v25`: Keeps the v21 dark navy/mint/gold theme and top archive dropdown; also aligns the low-price recommendation sentence with the ranked table (1/21, 1/25, 2/18).
 - `20261215_1508_icn-hkg-han-fli-date-sweep-v24`: Applies v21's dark navy/mint/gold color theme and wider card/table layout while keeping the report data and the archive dropdown at the top. Preserves the corrected low-price summary, 74-date Fli sweep, per-leg JSON, 28-night alternative, and official-site recheck guide.
 - `20261215_1239_icn-hkg-han-fli-date-sweep-v23`: Corrects the low-price summary to match the ranked table (24 Hanoi nights; 1/21, 1/25, 2/18; ₩1,022,300 detailed Fli sum). Preserves the full 74-date UO direct-fare sweep, per-leg JSON, 28-night alternative, and step-by-step HK Express official-site recheck guide. v22 is preserved unchanged.
 - `20261215_1227_icn-hkg-han-fli-date-sweep-v22`: Fli CLI 2-adult UO direct-fare sweep for 2027 ICN–HKG, HKG–HAN, HAN–HKG and HKG–ICN dates. Ranks same-day 2-leg connections, shows 4-leg trip sums as estimates (not official through-ticket prices), preserves all 74 date rows and search JSON, and gives a step-by-step HK Express official-site recheck guide.
