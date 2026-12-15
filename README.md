@@ -38,4 +38,4 @@ Prices are time-sensitive search snapshots, not booking guarantees. No purchase 
 
 - `20261215_1729_hkexpress-official-flight-picker-v28`: Rebuilds the two route options around the live HK Express booking pattern: booking-summary band, progress-like comparison stage, per-leg date/fare carousel, and horizontal flight results with minimum one-adult fare. Keeps dark mode and the 2-adult trip total separately.
 
-- `20261215_1820_hkexpress-one-and-two-fares-v29`: Uses fresh Fli one-adult fare as the main ticket price and the separately queried two-adult total in parentheses; shows three ticket columns per itinerary, one-adult date strips, and no inert calendar arrows.
+- `20261215_1820_hkexpress-one-and-two-fares-v29`: Uses HK Express official one-adult fare-only prices for six UO flights, preserves each prior v29 two-adult amount in parentheses, and marks 7C2201/VN414 as existing Fli references. Includes a six-query JSON evidence record and an explicit tax/fee exclusion note.

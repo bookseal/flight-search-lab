@@ -1,0 +1,51 @@
+{
+  "source": "HK Express official booking site",
+  "source_url": "https://mybooking.hkexpress.com/ko/flight-booking/select",
+  "observed_on": "2026-12-15",
+  "currency": "KRW",
+  "passengers": 1,
+  "trip_type": "one-way",
+  "fare_basis": "Displayed minimum KRW fare; taxes and booking-summary fees excluded per site notice.",
+  "results": [
+    {
+      "flight": "UO615",
+      "route": "ICN-HKG",
+      "date": "2027-02-02",
+      "fare_krw": 51000
+    },
+    {
+      "flight": "UO542",
+      "route": "HKG-HAN",
+      "date": "2027-02-06",
+      "fare_krw": 44800
+    },
+    {
+      "flight": "UO631",
+      "route": "ICN-HKG",
+      "date": "2027-01-28",
+      "fare_krw": 81000
+    },
+    {
+      "flight": "UO540",
+      "route": "HKG-HAN",
+      "date": "2027-02-01",
+      "fare_krw": 89500
+    },
+    {
+      "flight": "UO541",
+      "route": "HAN-HKG",
+      "date": "2027-02-18",
+      "fare_krw": 42100
+    },
+    {
+      "flight": "UO626",
+      "route": "HKG-ICN",
+      "date": "2027-02-18",
+      "fare_krw": 37600
+    }
+  ],
+  "notes": [
+    "These are fare-only displayed amounts, not final payable totals.",
+    "Non-HK Express legs 7C2201 and VN414 are not included."
+  ]
+}
