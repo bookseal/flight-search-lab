@@ -8,6 +8,7 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261215_1227_icn-hkg-han-fli-date-sweep-v22`: Fli CLI 2-adult UO direct-fare sweep for 2027 ICN–HKG, HKG–HAN, HAN–HKG and HKG–ICN dates. Ranks same-day 2-leg connections, shows 4-leg trip sums as estimates (not official through-ticket prices), preserves all 74 date rows and search JSON, and gives a step-by-step HK Express official-site recheck guide.
 - `20261213_2143_four-routes-cabin-only-v16`: January-only, cabin-baggage comparison. Hanoi 7 nights uses VietJet Eco at ₩341,452.10; the Hanoi–Shenzhen option uses a lower VietJet Eco outbound and still returns nonstop to Incheon. Separate-ticket risks and HK Express personal-item restrictions are labeled. v15 is preserved.
 
 - `20261213_2105_four-routes-jan-official-v15`: Dark-mode, responsive ticket-row comparison for four January 2027 routes, with airline logos, prominent dates/weekdays, carrier-direct booking links, and official-screen evidence. Shenzhen 7-night option returns nonstop from Shenzhen to Incheon; Hanoi–Shenzhen is three separately booked tickets with an overnight wait in Hanoi. No Agoda/OTA fare is used in the totals. Passenger details and payment were not entered.

@@ -1,0 +1,176 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "dates",
+  "trip_type": "ONE_WAY",
+  "query": {
+    "origin": "HKG",
+    "destination": "ICN",
+    "start_date": "2027-02-10",
+    "end_date": "2027-03-02",
+    "trip_duration": 3,
+    "is_round_trip": false,
+    "cabin_class": "ECONOMY",
+    "max_stops": "NON_STOP",
+    "departure_window": null,
+    "airlines": [
+      "UO"
+    ],
+    "sort_by_price": true,
+    "days": [],
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0
+  },
+  "count": 21,
+  "dates": [
+    {
+      "departure_date": "2027-02-10",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-10&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-11",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-11&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-12",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-12&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-13",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-13&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-14",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-14&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-15",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-15&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-16",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-16&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-17",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-17&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-18",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-18&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-19",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-19&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-20",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-20&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-21",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-21&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-22",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-22&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-23",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-23&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-24",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-24&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-25",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-25&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-26",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-26&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-27",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-27&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-02-28",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-02-28&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-03-02",
+      "return_date": null,
+      "price": 300872,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-03-02&curr=KRW&hl=ko&gl=KR"
+    },
+    {
+      "departure_date": "2027-03-01",
+      "return_date": null,
+      "price": 331538,
+      "currency": "KRW",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20HKG%20to%20ICN%20on%202027-03-01&curr=KRW&hl=ko&gl=KR"
+    }
+  ]
+}
