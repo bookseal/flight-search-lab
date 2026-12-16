@@ -8,6 +8,8 @@ Each report is preserved under `versions/YYYYMMDD_HHMM_topic/index.html`. Do not
 
 ## Reports
 
+- `20261216_1010_shenzhen-hongkong-fli-v30`: Resets the trip around Shenzhen rather than Hanoi. Compares 10/12/15-night nonstop ICN–HKG and ICN–SZX round trips for two adults; recommends Hong Kong entry on Fli's current fare snapshots, ranks three Hong Kong round-trip candidates across HK Express and Air Premia, separates Fli/Google Flights estimates from official-site evidence, embeds carrier screenshots, and preserves the Fli JSON search responses. No ticket was purchased.
+
 - `20261215_1648_hkexpress-two-order-total-v26`: Compares ICN→HAN→HKG→ICN and ICN→HKG→HAN→ICN in HK Express-style dark ticket cards. Shows each 2-adult one-way fare beside the 3-leg total, adds a 30-night alternative, and preserves the 103 daily Fli fare rows.
 - `20261215_1510_icn-hkg-han-fli-date-sweep-v25`: Keeps the v21 dark navy/mint/gold theme and top archive dropdown; also aligns the low-price recommendation sentence with the ranked table (1/21, 1/25, 2/18).
 - `20261215_1508_icn-hkg-han-fli-date-sweep-v24`: Applies v21's dark navy/mint/gold color theme and wider card/table layout while keeping the report data and the archive dropdown at the top. Preserves the corrected low-price summary, 74-date Fli sweep, per-leg JSON, 28-night alternative, and official-site recheck guide.

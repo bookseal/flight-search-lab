@@ -1,0 +1,680 @@
+{
+  "success": true,
+  "data_source": "google_flights",
+  "search_type": "flights",
+  "trip_type": "ROUND_TRIP",
+  "query": {
+    "origin": "ICN",
+    "destination": "SZX",
+    "departure_date": "2027-01-31",
+    "return_date": "2027-02-15",
+    "departure_window": null,
+    "airlines": null,
+    "cabin_class": "ECONOMY",
+    "max_stops": "0",
+    "sort_by": "CHEAPEST",
+    "passengers": 2,
+    "children": 0,
+    "infants_in_seat": 0,
+    "infants_on_lap": 0,
+    "exclude_airlines": null,
+    "alliances": null,
+    "exclude_alliances": null,
+    "top_n": 5
+  },
+  "count": 9,
+  "flights": [
+    {
+      "price": 1127600.0,
+      "currency": "KRW",
+      "duration": 455,
+      "stops": 0,
+      "outbound": {
+        "duration": 255,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T13:45:00",
+            "arrival_time": "2027-01-31T17:00:00",
+            "duration": 255,
+            "airline": {
+              "code": "CZ",
+              "name": "China Southern Airlines"
+            },
+            "flight_number": "3090",
+            "aircraft": "Airbus A321neo",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "legroom_rating": 2,
+              "power_type": "usb",
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T08:15:00",
+            "arrival_time": "2027-02-15T12:35:00",
+            "duration": 200,
+            "airline": {
+              "code": "CZ",
+              "name": "China Southern Airlines"
+            },
+            "flight_number": "3089",
+            "aircraft": "Airbus A321neo",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "legroom_rating": 2,
+              "power_type": "usb",
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTMxIiAKA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJDWjIEMzA5MGoHCAESA0lDTnIHCAESA1NaWBpAEgoyMDI3LTAyLTE1IiAKA1NaWBIKMjAyNy0wMi0xNRoDSUNOKgJDWjIEMzA4OWoHCAESA1NaWHIHCAESA0lDTkABQAFIAXABggELCP___________wGYAQE&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1274800.0,
+      "currency": "KRW",
+      "duration": 450,
+      "stops": 0,
+      "outbound": {
+        "duration": 250,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T14:55:00",
+            "arrival_time": "2027-01-31T18:05:00",
+            "duration": 250,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "634",
+            "aircraft": "Boeing 737",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 2,
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T09:35:00",
+            "arrival_time": "2027-02-15T13:55:00",
+            "duration": 200,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "633",
+            "aircraft": "Boeing 737",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 2,
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJaSDIDNjM0agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAlpIMgM2MzNqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1274800.0,
+      "currency": "KRW",
+      "duration": 450,
+      "stops": 0,
+      "outbound": {
+        "duration": 250,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T14:55:00",
+            "arrival_time": "2027-01-31T18:05:00",
+            "duration": 250,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "634",
+            "aircraft": "Boeing 737",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 2,
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T12:55:00",
+            "arrival_time": "2027-02-15T17:15:00",
+            "duration": 200,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "631",
+            "aircraft": "Airbus A320",
+            "legroom": "76\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 1,
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJaSDIDNjM0agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAlpIMgM2MzFqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1274800.0,
+      "currency": "KRW",
+      "duration": 480,
+      "stops": 0,
+      "outbound": {
+        "duration": 280,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T18:20:00",
+            "arrival_time": "2027-01-31T22:00:00",
+            "duration": 280,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "632",
+            "aircraft": "Airbus A320",
+            "legroom": "76\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 1,
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T09:35:00",
+            "arrival_time": "2027-02-15T13:55:00",
+            "duration": 200,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "633",
+            "aircraft": "Boeing 737",
+            "legroom": "74\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 2,
+              "seat_quality": "below_average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJaSDIDNjMyagcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAlpIMgM2MzNqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1274800.0,
+      "currency": "KRW",
+      "duration": 480,
+      "stops": 0,
+      "outbound": {
+        "duration": 280,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T18:20:00",
+            "arrival_time": "2027-01-31T22:00:00",
+            "duration": 280,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "632",
+            "aircraft": "Airbus A320",
+            "legroom": "76\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 1,
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T12:55:00",
+            "arrival_time": "2027-02-15T17:15:00",
+            "duration": 200,
+            "airline": {
+              "code": "ZH",
+              "name": "Shenzhen Airlines"
+            },
+            "flight_number": "631",
+            "aircraft": "Airbus A320",
+            "legroom": "76\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 1,
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJaSDIDNjMyagcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAlpIMgM2MzFqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1293800.0,
+      "currency": "KRW",
+      "duration": 455,
+      "stops": 0,
+      "outbound": {
+        "duration": 250,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T08:15:00",
+            "arrival_time": "2027-01-31T11:25:00",
+            "duration": 250,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "835",
+            "aircraft": "Airbus A330",
+            "legroom": "79\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "in_seat_video": true,
+              "on_demand_video": true,
+              "legroom_rating": 1,
+              "power_type": "plug_and_usb",
+              "video_type": "on_demand",
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 205,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T02:25:00",
+            "arrival_time": "2027-02-15T06:50:00",
+            "duration": 205,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "838",
+            "aircraft": "Airbus A330",
+            "legroom": "81\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 3,
+              "seat_quality": "above_average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJLRTIDODM1agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAktFMgM4MzhqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1293800.0,
+      "currency": "KRW",
+      "duration": 450,
+      "stops": 0,
+      "outbound": {
+        "duration": 250,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T08:15:00",
+            "arrival_time": "2027-01-31T11:25:00",
+            "duration": 250,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "835",
+            "aircraft": "Airbus A330",
+            "legroom": "79\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "in_seat_video": true,
+              "on_demand_video": true,
+              "legroom_rating": 1,
+              "power_type": "plug_and_usb",
+              "video_type": "on_demand",
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T12:40:00",
+            "arrival_time": "2027-02-15T17:00:00",
+            "duration": 200,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "836",
+            "aircraft": "Airbus A330",
+            "legroom": "79\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "in_seat_video": true,
+              "on_demand_video": true,
+              "legroom_rating": 1,
+              "power_type": "plug_and_usb",
+              "video_type": "on_demand",
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJLRTIDODM1agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAktFMgM4MzZqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1293800.0,
+      "currency": "KRW",
+      "duration": 445,
+      "stops": 0,
+      "outbound": {
+        "duration": 240,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T22:10:00",
+            "arrival_time": "2027-02-01T01:10:00",
+            "duration": 240,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "837",
+            "aircraft": "Airbus A330",
+            "legroom": "81\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 3,
+              "seat_quality": "above_average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 205,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T02:25:00",
+            "arrival_time": "2027-02-15T06:50:00",
+            "duration": 205,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "838",
+            "aircraft": "Airbus A330",
+            "legroom": "81\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 3,
+              "seat_quality": "above_average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJLRTIDODM3agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAktFMgM4MzhqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    },
+    {
+      "price": 1293800.0,
+      "currency": "KRW",
+      "duration": 440,
+      "stops": 0,
+      "outbound": {
+        "duration": 240,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "arrival_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "departure_time": "2027-01-31T22:10:00",
+            "arrival_time": "2027-02-01T01:10:00",
+            "duration": 240,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "837",
+            "aircraft": "Airbus A330",
+            "legroom": "81\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "legroom_rating": 3,
+              "seat_quality": "above_average"
+            }
+          }
+        ]
+      },
+      "return": {
+        "duration": 200,
+        "stops": 0,
+        "legs": [
+          {
+            "departure_airport": {
+              "code": "SZX",
+              "name": "Shenzhen Bao'an International Airport"
+            },
+            "arrival_airport": {
+              "code": "ICN",
+              "name": "Incheon International Airport"
+            },
+            "departure_time": "2027-02-15T12:40:00",
+            "arrival_time": "2027-02-15T17:00:00",
+            "duration": 200,
+            "airline": {
+              "code": "KE",
+              "name": "Korean Air"
+            },
+            "flight_number": "836",
+            "aircraft": "Airbus A330",
+            "legroom": "79\uc13c\ud2f0\ubbf8\ud130",
+            "cabin": "ECONOMY",
+            "amenities": {
+              "power": true,
+              "usb_power": true,
+              "in_seat_video": true,
+              "on_demand_video": true,
+              "legroom_rating": 1,
+              "power_type": "plug_and_usb",
+              "video_type": "on_demand",
+              "seat_quality": "average"
+            }
+          }
+        ]
+      },
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMxIh8KA0lDThIKMjAyNy0wMS0zMRoDU1pYKgJLRTIDODM3agcIARIDSUNOcgcIARIDU1pYGj8SCjIwMjctMDItMTUiHwoDU1pYEgoyMDI3LTAyLTE1GgNJQ04qAktFMgM4MzZqBwgBEgNTWlhyBwgBEgNJQ05AAUABSAFwAYIBCwj___________8BmAEB&curr=KRW&hl=ko-KR&gl=KR"
+    }
+  ],
+  "booking_url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20SZX%20on%202027-01-31%20through%202027-02-15&curr=KRW&hl=ko-KR&gl=KR"
+}
